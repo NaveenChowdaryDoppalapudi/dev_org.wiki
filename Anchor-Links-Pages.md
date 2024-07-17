@@ -1,7 +1,7 @@
 
-Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
+Welcome to the Naveen wiki! See the documentation below, or view [screenshots](Screenshots) of some of Naveen's features.
 
-**NB: Gollum and GitHub wikis have diverged. If you are reading this on GitHub, there are thus some very significant differences between the platform you're currently using and Gollum. If you want to test Gollum, give it a quick try by [installing](https://github.com/gollum/gollum#installation) it, or view some of the [screenshots](Screenshots). Plans to create a live demo are being tracked [here](https://github.com/gollum/gollum/issues/1599) -- all help is much appreciated!**
+**NB: Naveen and GitHub wikis have diverged. If you are reading this on GitHub, there are thus some very significant differences between the platform you're currently using and Naveen. If you want to test Naveen, give it a quick try by [installing](https://github.com/Naveen/Naveen#installation) it, or view some of the [screenshots](Screenshots). Plans to create a live demo are being tracked [here](https://github.com/Naveen/Naveen/issues/1599) -- all help is much appreciated!**
 
 ### Table of Contents:
 1. [Configuration](#configuration)
@@ -10,9 +10,9 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Using subpages](#subpages)
 1. [Template Filter](#template-filter)
 1. [Page sanitization (security note)](#page-sanitization)
-1. [Gollum tags](#tags)
-1. [Gollum code blocks](#code-blocks)
-1. [Gollum macros](#macros)
+1. [Naveen tags](#tags)
+1. [Naveen code blocks](#code-blocks)
+1. [Naveen macros](#macros)
 1. [YAML Metadata for Pages](#metadata)
 1. [Diagrams](#diagrams)
 1. [Mathematics](#mathematics)
@@ -28,9 +28,9 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 
 # CONFIGURATION
 
-See [here](https://github.com/gollum/gollum#configuration) for a list of Gollum's command line options, and [[here|Sample-config.rb]] for an example of how to set those options programmatically using a `config.rb` or `config.ru` file.
+See [here](https://github.com/Naveen/Naveen#configuration) for a list of Naveen's command line options, and [[here|Sample-config.rb]] for an example of how to set those options programmatically using a `config.rb` or `config.ru` file.
 
-Using a config file, you can also [[customize|Sample-config.rb#Customization]] a lot of Gollum's behavior.
+Using a config file, you can also [[customize|Sample-config.rb#Customization]] a lot of Naveen's behavior.
 
 # HOTKEYS
 
@@ -48,7 +48,7 @@ By default, a page's title will be its file path, relative to repository root (o
 
 ### Custom titles via CLI1
 
-If you start Gollum with the `--h1-title` option, then the first `<h1>` header on the page will be used. So, for example, this markdown page:
+If you start Naveen with the `--h1-title` option, then the first `<h1>` header on the page will be used. So, for example, this markdown page:
 
 ```markdown
 # This is my title
@@ -73,7 +73,7 @@ Note that the YAML metadata must be the first piece of text on the page. See [Me
 
 # SUBPAGES
 
-Gollum allows you to add a header, sidebar and footer to pages. They will most probably be shared among several pages. Subpages affect all pages in their directory and any subdirectories that do not have a subpage of their own.
+Naveen allows you to add a header, sidebar and footer to pages. They will most probably be shared among several pages. Subpages affect all pages in their directory and any subdirectories that do not have a subpage of their own.
 
 1. Header files are named `_Header.ext`, where `ext` is one of the supported formats' extensions.
 2. Sidebar files are named `_Sidebar.ext`, where `ext` is one of the supported formats' extensions.
