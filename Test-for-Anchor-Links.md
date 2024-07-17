@@ -1,20 +1,23 @@
 Quickstart for writing on GitHub
 Learn advanced formatting features by creating a README for your GitHub profile.
-  ## 1. Intro  
-  ## 2. Help
-  ## 3. Code
-  ## 4. Test
-  ## 5. Markdown 
+1.   [Intro](#Intro)
+1.   [Help](#Help)  
+1.   [Code](#Code)  
+1.   [Test](#Test)  
+1.   [Markdown](#Markdown) 
 
 
 
-
-`Markdown is an easy-to-read, easy-to-write language for formatting plain text. You can use Markdown syntax, along with some additional HTML tags, to format your writing on GitHub, in places like repository READMEs and comments on pull requests and issues. In this guide, you'll learn some advanced formatting features by creating or editing a README for your GitHub profile.`
+# Intro
+ Markdown is an easy-to-read, easy-to-write language for formatting plain text. You can use Markdown syntax, along with some additional HTML 
+ tags, to format your writing on GitHub, in places like repository READMEs and comments on pull requests and issues. In this guide, you'll 
+ learn some advanced formatting features by creating or editing a README for your GitHub profile.
 
 If you're new to Markdown, you might want to start with "[Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)" or the [Communicate using Markdown](https://github.com/skills/communicate-using-markdown) GitHub Skills course.
 
 If you already have a profile README, you can follow this guide by adding some features to your existing README, or by creating a gist with a Markdown file called something like about-me.md. For more information, see "[Creating gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)."
 
+# Help
 [Creating or editing your profile README](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#creating-or-editing-your-profile-readme)
 Your profile README lets you share information about yourself with the community on GitHub.com. The README is displayed at the top of your profile page.
 
@@ -28,6 +31,7 @@ In the upper-right corner of any GitHub page, click your profile photo, then cli
 
 Click the  next to your profile README.
 
+# Code
 Screenshot of @octocat's profile README. A pencil icon is outlined in dark orange.
 [Adding an image to suit your visitors](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#adding-an-image-to-suit-your-visitors)
 You can include images in your communication on GitHub. Here, you'll add a responsive image, such as a banner, to the top of your profile README.
@@ -61,6 +65,8 @@ For more information on using images in Markdown, see "[Basic writing and format
 </picture>
 [How the image looks](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#how-the-image-looks)
 Screenshot of the "Preview" tab of a GitHub comment, in light mode. An image of a smiling sun fills the box.
+
+# Test
 
 [Adding a table](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#adding-a-table)
 You can use Markdown tables to organize information. Here, you'll use a table to introduce yourself by ranking something, such as your most-used programming languages or frameworks, the things you're spending your time learning, or your favorite hobbies. When a table column contains numbers, it's useful to right-align the column by using the syntax --: below the header row.
@@ -99,6 +105,7 @@ Hi, I'm Mona. You might recognize me as GitHub's mascot.
 [How the table looks](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#how-the-table-looks)
 Screenshot of the "Preview" tab of a GitHub comment. Under the "About me" heading is a rendered table with a ranked list of languages.
 
+# Markdown
 [Adding a collapsed section](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#adding-a-collapsed-section)
 To keep your content tidy, you can use the <details> tag to create an expandible collapsed section.
 
